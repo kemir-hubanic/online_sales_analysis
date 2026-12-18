@@ -13,3 +13,10 @@ manager.add_product(Product("Camera", 1100, 2))
 
 manager.display_all_products()
 print("Total value: ",manager.total_value())
+
+cart = Cart()
+for product in sample(manager.products, 3):
+    cart.add_product(product)
+    
+cart.display_cart()
+print("Total cart value:", cart.total_cart_value())
