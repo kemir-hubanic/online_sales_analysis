@@ -7,10 +7,13 @@ from cart import Cart
 from random import sample
 
 manager = ProductManager()
-manager.add_product(Product("Mouse", 25, 15))
-manager.add_product(Product("Tablet", 450, 3))
-manager.add_product(Product("Charger", 20, 25))
-manager.add_product(Product("Webcam", 80, 6))
+manager.add_product(Product("Laptop", 900, 3))
+manager.add_product(Product("Speaker", 45, 8))
+manager.add_product(Product("Keyboard", 60, 5))
+manager.add_product(Product("Camera", 1100, 2))
+
+manager.display_all_products()
+print("Total value: ",manager.total_value())
 
 cart = Cart()
 for product in sample(manager.products, 3):
