@@ -22,3 +22,8 @@ class ProductManager:
         for product in self.products:
             tot += product.price * product.quantity
         return tot
+
+    def remove_product(self, name):
+        before = len(self.products)
+        self.products = [p for p in self.products if p.name != name]
+        return len(self.products) < before
