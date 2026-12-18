@@ -12,7 +12,8 @@ manager.add_product(Product("TV", 30, 10))
 manager.add_product(Product("Monitor", 200, 2))
 manager.add_product(Product("Samsung",1200,6))
 
-
+manager.display_all_products()
+print(manager.total_value())
 
 cart = Cart()
 for product in sample(manager.products, 3):
